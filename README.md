@@ -1,6 +1,5 @@
 # CVSofts N0thing Game
-<pre>
-                                                                                                                  
+<pre>                                                                                                             
                               ,,          ,,                                                                      
 `7MN.   `7MF'          mm   `7MM          db                         .g8"""bgd                                    
   MMN.    M            MM     MM                                   .dP'     `M                                    
